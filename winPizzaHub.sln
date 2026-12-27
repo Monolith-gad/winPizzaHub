@@ -5,9 +5,9 @@ VisualStudioVersion = 18.11.12402.416 oobstable
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "winPizzaHub", "winPizzaHub\winPizzaHub.csproj", "{3A909394-B2F7-4E0D-A6CB-06947A980E94}"
 EndProject
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "images", "images", "{9C9332D0-EB06-4ED7-8A91-9378002B3BFA}"
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Элементы решения", "Элементы решения", "{8B03353C-D2A0-4EFD-8188-B4975CAFE9BF}"
 	ProjectSection(SolutionItems) = preProject
-		data\pizza01.jpg = data\pizza01.jpg
+		readme.md = readme.md
 	EndProjectSection
 EndProject
 Global
